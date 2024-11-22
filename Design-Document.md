@@ -4,6 +4,8 @@ Delivery Trail is a delivery driving game that is inspired by games like Trackma
 
 The gameplay revolves around different levels that are short and sweet but include some challenge. This challenge is up to the player, since all the levels include 3 ranks of rewards that you can get based on your performance. So if you are a new player, you don't need to go for gold and can instead enjoy the game more casually.
 
+The goal is to create a game that is easy and fast to pick up, but one that will include enough replay value that more players will play through the levels more than once.
+
 ## Technology
 
 ### Game engine
@@ -15,3 +17,9 @@ Unity is also a good choice for our game, since it includes all sorts of nice fe
 ### Platforms
 
 Delivery Trail will be developed for the PC market. It will include controller support as well, so in theory it could be ported to a console as well. The game has Windows builds for both the x86 and ARM CPU-architectures, as well as Linux x86.
+
+## The target audience
+
+This game is directed towards a wide range of players with different skills. Because the game is built around the idea of  "choose your own difficulty", it can be played and enjoyed by many different kinds of gamers. The levels are short and sweet at a maximum of a couple of minutes. This makes the game easy to pick up and play without needing a large time or attention commitment. The player does not need to put full focus into the game and can instead enjoy trying to beat the records while listening to a podcast or watching a TV show.
+
+The more casual crowd can have fun driving through the levels and progressing one level at a time. Meanwhile the more competitive and hardcore gamers have the chance to try clearing all the gold medals for the levels. The more speedrun centric people can also try to get the absolute best times they can and drive against the times of other people.
