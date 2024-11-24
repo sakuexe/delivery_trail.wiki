@@ -34,3 +34,55 @@ Delivery Trail will be developed for the PC market. It will include controller s
 This game is directed towards a wide range of players with different skills. Because the game is built around the idea of  "choose your own difficulty", it can be played and enjoyed by many different kinds of gamers. The levels are short and sweet at a maximum of a couple of minutes. This makes the game easy to pick up and play without needing a large time or attention commitment. The player does not need to put full focus into the game and can instead enjoy trying to beat the records while listening to a podcast or watching a TV show.
 
 The more casual crowd can have fun driving through the levels and progressing one level at a time. Meanwhile the more competitive and hardcore gamers have the chance to try clearing all the gold medals for the levels. The more speedrun centric people can also try to get the absolute best times they can and drive against the times of other people.
+
+## Game concepts
+
+### Basics
+
+### How does it differ to other existing games?
+
+### Why is it better?
+
+### How do you plan to make money with it?
+
+### Executive summary (elevator speech)
+
+## User interface
+
+### Menus
+
+### Controls
+
+### Error handling
+
+## Story
+
+Characters and their background
+
+## Game progression
+
+Game levels and whatnot
+
+## Development plan and scheduling of the process
+
+### Priorities
+
+**High priorities**
+
+- example
+
+**Mid priorities**
+
+- example
+
+**Mid priorities**
+
+- example
+
+## Updates
+
+Do we plan on updating the game?
+
+## References and extra information
+
+References to documents, books or other games.
