@@ -69,6 +69,8 @@ Skins for the delivery car would provide the player with chance to stand out fro
 
 Finally, the game levels could include big advertisement boards with purchasable advertisement spots. The starting point could have these banners as well. This way the monetization would not interfere with the gameplay and the game world would stay feeling consistent and grounded in reality.
 
+![The monetization ideas](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/monetization_ideas.png)
+
 ### Executive summary (elevator speech)
 
 The game is fun, fast paced and includes player creativity and freedom for expression. In today's entertainment climate, people have millions of things fighting for **100%** of their attention. We are not asking for **100%** of the attention, but around **50%** instead. This way the player can have the chance to catch up on the new seasons of their favorite show or listen to the new episode of the podcast their friend recommended to them.
