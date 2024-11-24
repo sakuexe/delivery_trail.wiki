@@ -1,5 +1,11 @@
 # Design document for Delivery Trail
 
+_"Fast Wheels, Faster Meals!"_
+
+**Game created by**: [Aleksi Halttunen](https://github.com/hattuonjumala), [Arttu Saarela](https://github.com/ArttuSaarela), [Janne Kinnunen](https://github.com/jannekin), [Joona Laaksonen](https://github.com/JoonaLaa), [Saku Karttunen](https://github.com/sakuexe)
+
+## Overview
+
 Delivery Trail is a delivery driving game that is inspired by games like Trackmania and Crazy Taxi. The aim of the game is to deliver pizzas to the customers of the pizza place that you are working at.
 
 The gameplay revolves around different levels that are short and sweet but include some challenge. This challenge is up to the player, since all the levels include 3 ranks of rewards that you can get based on your performance. So if you are a new player, you don't need to go for gold and can instead enjoy the game more casually.
