@@ -20,9 +20,14 @@ The game engine of choice for the game is Unity. We chose Unity because it is us
 
 Unity is also a good choice for our game, since it includes all sorts of nice features and lots of ready made assets from the Unity Asset Store.
 
+![Unity logo](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/unity_logo.png)
+
 ### Platforms
 
 Delivery Trail will be developed for the PC market. It will include controller support as well, so in theory it could be ported to a console as well. The game has Windows builds for both the x86 and ARM CPU-architectures, as well as Linux x86.
+
+![Windows logo](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/windows_logo.png)
+![Linux logo](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/linux_logo.png)
 
 ## The target audience
 
