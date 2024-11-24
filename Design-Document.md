@@ -45,6 +45,8 @@ The game revolves around small, easy to start levels. The length of these levels
 
 The game is easy to pick up and play because the basic concept is simple and does not require lots of brain processing to enjoy. This way the game can be played while enjoying other forms of media for a more casual and fun experience. The hardcore gamers can instead focus harder on trying to beat their times and on getting the best customer satisfaction.
 
+The game will also include a scoreboard of the best times on the levels. When the player finishes the level, they will get their time on the board. This board would likely be filled with times gotten during the development. If there is enough time, it could also implement an online component.
+
 ![The core concepts of the game](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/core_concepts.svg)
 
 ### How does it differ to other existing games?
@@ -87,11 +89,13 @@ The lifespan of the game is very varied. Player's that are not interested can pi
 
 ## Story
 
-Characters and their background
+The main character of the game is you, the player controlling the car. The game also includes characters like the boss of the fast food establishment. The customers could also have dialogue that they say during the deliveries, but that is a lower priority.
+
+As established in the previous sections, the game does not prioritize the story. It is likely that due to the incredibly small development time, that there is no story at all. Other than deliver the pizzas and make the customers happy.
 
 ## Game progression
 
-Game levels and whatnot
+The game progresses one level at time. The later levels could be locked behind a specified customer satisfaction threshold. These levels can be played non-linearly otherwise.
 
 ## Development plan and scheduling of the process
 
@@ -99,20 +103,28 @@ Game levels and whatnot
 
 **High priorities**
 
-- example
+- Create 3 levels
+- Create a title screen and a level selector menu
+- Make the car feel good to control
+- Add sound effects to the game
+- Timing system that shows your improvement to prior times on the level
 
 **Mid priorities**
 
-- example
+- Replay system that would allow to see how the level went
+- 1 or 2 extra levels
+- Online leaderboards for levels
 
-**Mid priorities**
+**Low priorities**
 
-- example
+- Story and character dialogue
+- Level progression thresholds
 
 ## Updates
 
-Do we plan on updating the game?
+The game will likely not receive updates after the game development module. If there is enough interest in it more levels could be easily added to the game post-launch.
 
 ## References and extra information
 
-References to documents, books or other games.
+- Trackmania [trackmania.com](https://www.trackmania.com/)
+- Crazy taxi [Crazy Taxi - Wikipedia](https://en.wikipedia.org/wiki/Crazy_Taxi)
