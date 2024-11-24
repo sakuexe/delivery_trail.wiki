@@ -45,6 +45,8 @@ The game revolves around small, easy to start levels. The length of these levels
 
 The game is easy to pick up and play because the basic concept is simple and does not require lots of brain processing to enjoy. This way the game can be played while enjoying other forms of media for a more casual and fun experience. The hardcore gamers can instead focus harder on trying to beat their times and on getting the best customer satisfaction.
 
+![The core concepts of the game](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/core_concepts.svg)
+
 ### How does it differ to other existing games?
 
 The game differs form other games by being easier and faster to just pick up and play. It respects your time by not including anything unnecessary to the gameplay, like cutscenes. Perfect for the busy and multitasking player of today!
