@@ -77,11 +77,50 @@ By providing the player with creative expression through gameplay freedom, we wi
 
 The lifespan of the game is very varied. Player's that are not interested can pick up the game, try it out and put it down if the gameplay loop does not interest them. Instead the players that love speedrunning, personal improvement and gameplay freedom that the game gives can be hooked on it for a long time to come. With the expectations that there will be other players to compete against in the leaderboards.
 
+## Gameplay
+
+### Game Elements
+
+Elements of the game go here.
+
+### Game Mechanics
+
+Mechanics go here.
+
 ## User interface
+
+The game's art style is low poly. Which means that the assets' topology is very minimal. The user interface is more modern, which gives the game a nice contrast of classic and modern.
 
 ### Menus
 
+- Title screen / Main menu
+- Level selection menu
+- Level finish menu
+
 ### Controls
+
+The game includes the following main actions:
+
+- Acceleration
+- Braking
+- Steering
+- Camera Movement
+
+These controls are added with Unity's Input Manager toolkit. This allows us to add controls to them without touching the code again. This makes it very easy to add controller support alongside mouse and keyboard. We can also add multiple mappings to a single action, so that it is easy to support for example W,A,S,D and the Arrow Keys. (Unity, n.d-a)
+
+#### Controller bindings
+
+- **Acceleration**: Right trigger
+- **Braking**: Left trigger
+- **Steering**: Left analogue stick
+- **Camera Movement**: Right analogue stick
+
+#### Keyboard and mouse bindings
+
+- **Acceleration**: W | Up-arrow | Left mouse button
+- **Braking**: S | Down-arrow | Right mouse button
+- **Steering**: A (left) D (right) | Left and right arrow keys
+- **Camera Movement**: Mouse movement
 
 ### Error handling
 
@@ -123,6 +162,12 @@ The game progresses one level at time. The later levels could be locked behind a
 The game will likely not receive updates after the game development module. If there is enough interest in it more levels could be easily added to the game post-launch.
 
 ## References and extra information
+
+### References
+
+Unity. n.d-a. _Input Manager_. [https://docs.unity3d.com/Manual/class-InputManager.html](https://docs.unity3d.com/Manual/class-InputManager.html)
+
+### Links
 
 - Trackmania [trackmania.com](https://www.trackmania.com/)
 - Crazy taxi [Crazy Taxi - Wikipedia](https://en.wikipedia.org/wiki/Crazy_Taxi)
