@@ -4,6 +4,10 @@ _"Fast Wheels, Faster Meals!"_
 
 **Game created by**: [Aleksi Halttunen](https://github.com/hattuonjumala), [Arttu Saarela](https://github.com/ArttuSaarela), [Janne Kinnunen](https://github.com/jannekin), [Joona Laaksonen](https://github.com/JoonaLaa), [Saku Karttunen](https://github.com/sakuexe)
 
+## Table of contents
+
+it will be placed here after the basics are done.
+
 ## Overview
 
 Delivery Trail is a delivery driving game that is inspired by games like Trackmania and Crazy Taxi. The aim of the game is to deliver pizzas to the customers of the pizza place that you are working at.
@@ -37,15 +41,39 @@ The more casual crowd can have fun driving through the levels and progressing on
 
 ## Game concepts
 
-### Basics
+The game revolves around small, easy to start levels. The length of these levels are always under 2 minutes. You play as a delivery driver that has to get the delivery to the customer as fast as you can! The customer satisfaction is then based on the amount of time taken.
+
+The game is easy to pick up and play because the basic concept is simple and does not require lots of brain processing to enjoy. This way the game can be played while enjoying other forms of media for a more casual and fun experience. The hardcore gamers can instead focus harder on trying to beat their times and on getting the best customer satisfaction.
 
 ### How does it differ to other existing games?
 
+The game differs form other games by being easier and faster to just pick up and play. It respects your time by not including anything unnecessary to the gameplay, like cutscenes. Perfect for the busy and multitasking player of today!
+
+On top of this the gameplay loop is designed to be simple while providing potential for it's own community of time trialing fans.
+
+By keeping the theming fun and lighthearted, it allows for fun to be had while playing it without taking itself too seriously. This also has the chance of creating fun gameplay moments that have the potential to interest people to show it to their friends.
+
 ### Why is it better?
+
+The game is better than the competition because it respects the player and lets them create their own level of challenge. It does not expect the levels to be beaten in a singular way, providing possibilities for creativity and expression in the gameplay.
 
 ### How do you plan to make money with it?
 
+The level progression could be tied to your customer satisfaction score from the previously played levels. This way the player would need to achieve a specified level of success before continuing to the next levels. The customer satisfaction could then be bribed via in-game micro-transactions that would let you progress without succeeding in the prior delivery levels.
+
+Skins for the delivery car would provide the player with chance to stand out from other players. These skins could be purchased with the game progression currency (like the customer satisfaction score) or bought with in-game premium currency (like the bribes in the previous paragraph).
+
+Finally, the game levels could include big advertisement boards with purchasable advertisement spots. The starting point could have these banners as well. This way the monetization would not interfere with the gameplay and the game world would stay feeling consistent and grounded in reality.
+
 ### Executive summary (elevator speech)
+
+The game is fun, fast paced and includes player creativity and freedom for expression. In today's entertainment climate, people have millions of things fighting for **100%** of their attention. We are not asking for **100%** of the attention, but around **50%** instead. This way the player can have the chance to catch up on the new seasons of their favorite show or listen to the new episode of the podcast their friend recommended to them.
+
+By providing the player with creative expression through gameplay freedom, we will be able to hook the player's interest. The hooked player could even be then interested in improving and going for world records on singular levels in the future, thanks to the instant reward mechanism that the personal time improvement gives.
+
+### Planned lifespan
+
+The lifespan of the game is very varied. Player's that are not interested can pick up the game, try it out and put it down if the gameplay loop does not interest them. Instead the players that love speedrunning, personal improvement and gameplay freedom that the game gives can be hooked on it for a long time to come. With the expectations that there will be other players to compete against in the leaderboards.
 
 ## User interface
 
