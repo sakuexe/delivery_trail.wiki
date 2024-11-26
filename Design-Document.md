@@ -33,7 +33,7 @@ Delivery Trail will be developed for the PC market. It will include controller s
 
 This game is directed towards a wide range of players with different skills. Because the game is built around the idea of  "choose your own difficulty", it can be played and enjoyed by many different kinds of gamers. The levels are short and sweet at a maximum of a couple of minutes. This makes the game easy to pick up and play without needing a large time or attention commitment. The player does not need to put full focus into the game and can instead enjoy trying to beat the records while listening to a podcast or watching a TV show.
 
-The more casual crowd can have fun driving through the levels and progressing one level at a time. Meanwhile the more competitive and hardcore gamers have the chance to try clearing all the gold medals for the levels. The more speedrun centric people can also try to get the absolute best times they can and drive against the times of other people.
+The more casual crowd can have fun driving through the levels and progressing one level at a time. Meanwhile the more competitive and hardcore gamers have the chance to try clearing all the gold medals for the levels. The more speedrun centric people can also try to get the absolute best times they can and drive against the times of other people. More on this can be found in the Game Elements section.
 
 ## Game concepts
 
@@ -81,11 +81,48 @@ The lifespan of the game is very varied. Player's that are not interested can pi
 
 ### Game Elements
 
-Elements of the game go here.
+#### Time
+
+The main element of the game is time. This is used in each level as a player specified difficulty setting. This means that the game does not ask you to choose a difficulty setting straight out. Instead the the player chooses which medals will they try to go for. This way the playing field stays even for all levels of players while not affecting the experience of players with different skill levels. The next image shows an example of this. The end of the level shows all of the time requirements that there are, so that the player knows what to go for on their next run.
+
+![Example of different rewards based on time taken to complete levels](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/medal_example.jpg)
+
+This element could also include a secret highly difficult time that would be shown to the player once they get the gold time. This time could be the best time of the creators of the level for example.
+
+#### Cleanliness
+
+The other element planned for the game is for discouraging the player from hitting obstacles like walls or solid props. When the player would hit another obstacle, they would lose one of the pizza boxes from the top of their car. At the end of the level, the missing pizza boxes would count up to penalty time given.
+
+![Example of a penalty given at the level result screen](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/penalty_example.jpg)
+
+These are the main elements of the gameplay that the game uses to rank your success and customer satisfaction.
 
 ### Game Mechanics
 
-Mechanics go here.
+#### Car suspension
+
+The suspension of the car is programmed by our team. It uses raycast to count the amount of force that needs to be given to the car to keep it off the ground. The properties of it can be changed. It includes the following editable properties:
+
+- Spring Stiffness
+- Rest Length
+- Spring Travel
+- Damper Stiffness (zeta value)
+
+The suspension is comprised of 4 dampened springs. These springs use basic physics calculation for calculating the force upwards to keep the car off the ground. For calculating the dampened spring force, we use the following formula:
+
+```csharp
+SpringForce = Offset * Stiffness
+DampeningForce = SpringVelocity * DamperStiffness
+Force = SpringForce - DampeningForce
+```
+
+For getting the damper stiffness, we calculate it using the Zeta value given.
+
+```csharp
+DamperStiffness = (2 * sqrt(SpringStiffness * CarMass)) * Zeta
+```
+
+(LibreTexts, n.d.) (AshDev, 2024) (Toyful Games, 2022)
 
 ## User interface
 
@@ -148,6 +185,7 @@ The game progresses one level at time. The later levels could be locked behind a
 
 **Mid priorities**
 
+- Penalty system for collisions with obstacles
 - Replay system that would allow to see how the level went
 - 1 or 2 extra levels
 - Online leaderboards for levels
@@ -165,7 +203,13 @@ The game will likely not receive updates after the game development module. If t
 
 ### References
 
+Ash Dev. 8.3.2024. _Arcade Car Controller Part 1 | Suspension tutorial Unity | AshDev_. [https://www.youtube.com/watch?v=sWshRRDxdSU](https://www.youtube.com/watch?v=sWshRRDxdSU&t=409s)
+
+LibreTexts. n.d. _15.6 Damped Oscillations_. [https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)/15%3A_Oscillations/15.06%3A_Damped_Oscillations)](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)/15%3A_Oscillations/15.06%3A_Damped_Oscillations)
+
 Unity. n.d-a. _Input Manager_. [https://docs.unity3d.com/Manual/class-InputManager.html](https://docs.unity3d.com/Manual/class-InputManager.html)
+
+Toyful Games. 9.7.2022. _Making Custom Car Physics in Unity (for Very Very Valet)_ [https://www.youtube.com/watch?v=CdPYlj5uZeI](https://www.youtube.com/watch?v=CdPYlj5uZeI)
 
 ### Links
 
