@@ -43,7 +43,7 @@ The game is easy to pick up and play because the basic concept is simple and doe
 
 The game will also include a scoreboard of the best times on the levels. When the player finishes the level, they will get their time on the board. This board would likely be filled with times gotten during the development. If there is enough time, it could also implement an online component.
 
-![The core concepts of the game](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/core_concepts.svg)
+![The core concepts of the game](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/core_concepts.jpg)
 
 ### How does it differ to other existing games?
 
