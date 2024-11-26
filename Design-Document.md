@@ -122,6 +122,10 @@ For getting the damper stiffness, we calculate it using the Zeta value given.
 DamperStiffness = (2 * sqrt(SpringStiffness * CarMass)) * Zeta
 ```
 
+The component can be found in the following link and it includes code comments with formulas and extra info
+
+[Suspension.cs -script](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Code/Vehicle/Suspension.cs)
+
 (LibreTexts, n.d.) (AshDev, 2024) (Toyful Games, 2022)
 
 #### Powertrain
@@ -156,6 +160,10 @@ Force = CarMass * EngineBrakingMultiplier;
 Deceleration = Force * (PowerCurve.Evaluate(rpm / maxRpm) * 3);
 ```
 
+The component can be found in the following link and it includes code comments with formulas and extra info
+
+[Powertrain.cs -script](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Code/Vehicle/Powertrain.cs)
+
 #### Steering
 
 The steering component is used for rotating the front tires as well as handling the sideways traction of the tires. This way the car does not slide sideways erratically. It had the following editable parameters.
@@ -174,6 +182,10 @@ The sideways grip is calculated using the simple formula of:
 TireGrip = tire.GripCurve.Evaluate(CurrentSpeed);
 desiredVelocityChange = (ChangeInVelocity / Time) * TireGrip;
 ```
+
+The component can be found in the following link and it includes code comments with formulas and extra info
+
+[Steering.cs -script](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Code/Vehicle/Steering.cs)
 
 (Toyful Games, 2022)
 
@@ -197,6 +209,10 @@ RearBrakeForce = BreakForce - FrontBrakeForce;
 ```
 
 The braking component also handles the reverse gear, which is activated when the car is still and the player presses the brake button down.
+
+The component can be found in the following link and it includes code comments with formulas and extra info
+
+[Braking.cs -script](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Code/Vehicle/Braking.cs)
 
 ## User interface
 
