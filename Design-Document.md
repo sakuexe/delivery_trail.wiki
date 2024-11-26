@@ -251,6 +251,8 @@ These controls are added with Unity's Input Manager toolkit. This allows us to a
 
 ### Error handling
 
+In our game code, we use Assertion-esque checks that help identify errors and their fixes if they come up. This was inspired by the TigerStyle programming of TigerBeetle. It also lends itself nicely for automated testing in the future. Try-Catch is used to the best of our abilities where it is possible, but due to the extremely little amount of time for this project, error handling is not the highest priority. Instead the project is prioritizing documentation over it. (TigerBeetle, 2024)
+
 ## Story
 
 The main character of the game is you, the player controlling the car. The game also includes characters like the boss of the fast food establishment. The customers could also have dialogue that they say during the deliveries, but that is a lower priority.
@@ -284,6 +286,7 @@ The game progresses one level at time. The later levels could be locked behind a
 
 - Story and character dialogue
 - Level progression thresholds
+- More through error handling
 
 ## Updates
 
@@ -298,6 +301,8 @@ Ash Dev. 8.3.2024. _Arcade Car Controller Part 1 | Suspension tutorial Unity | A
 LibreTexts. n.d. _15.6 Damped Oscillations_. [https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)/15%3A_Oscillations/15.06%3A_Damped_Oscillations)](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)/15%3A_Oscillations/15.06%3A_Damped_Oscillations)
 
 Unity. n.d-a. _Input Manager_. [https://docs.unity3d.com/Manual/class-InputManager.html](https://docs.unity3d.com/Manual/class-InputManager.html)
+
+TigerBeetle. 5.11.2024. _Tiger Style_. [https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md](https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md)
 
 Toyful Games. 9.7.2022. _Making Custom Car Physics in Unity (for Very Very Valet)_ [https://www.youtube.com/watch?v=CdPYlj5uZeI](https://www.youtube.com/watch?v=CdPYlj5uZeI)
 
