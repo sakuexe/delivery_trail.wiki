@@ -6,9 +6,9 @@ _"Fast Wheels, Faster Meals!"_
 
 ## Overview
 
-Delivery Trail is a delivery driving game that is inspired by games like Trackmania and Crazy Taxi. The aim of the game is to deliver pizzas to the customers of the pizza place that you are working at.
+Delivery Trail is a delivery based driving game that is inspired by games like Trackmania and Crazy Taxi. The aim of the game is to deliver pizzas to the customers of the establishment that you are working at.
 
-The gameplay revolves around different levels that are short and sweet but include some challenge. This challenge is up to the player, since all the levels include 3 ranks of rewards that you can get based on your performance. So if you are a new player, you don't need to go for gold and can instead enjoy the game more casually.
+The gameplay revolves around completing levels as fast as you can. The levels are short and sweet but include some challenge and replay value as well. The amount of challenge is up to the player, since all the levels rank your performance and show you different time goals that you can try to hit. So if you are a new player, you don't need to go for gold and can instead enjoy the game more casually. More about this can be found at section [Game Elements](#game-elements).
 
 The goal is to create a game that is easy and fast to pick up, but one that will include enough replay value that more players will play through the levels more than once.
 
@@ -24,16 +24,16 @@ Unity is also a good choice for our game, since it includes all sorts of nice fe
 
 ### Platforms
 
-Delivery Trail will be developed for the PC market. It will include controller support as well, so in theory it could be ported to a console as well. The game has Windows builds for both the x86 and ARM CPU-architectures, as well as Linux x86.
+Delivery Trail will be developed for the PC market. It will include controller support as well, so in theory it could be ported to a console later. The game has Windows builds for both the x86 and ARM CPU-architectures, as well as Linux x86.
 
 ![Windows logo](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/windows_logo.png)
 ![Linux logo](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/linux_logo.png)
 
 ## The target audience
 
-This game is directed towards a wide range of players with different skills. Because the game is built around the idea of  "choose your own difficulty", it can be played and enjoyed by many different kinds of gamers. The levels are short and sweet at a maximum of a couple of minutes. This makes the game easy to pick up and play without needing a large time or attention commitment. The player does not need to put full focus into the game and can instead enjoy trying to beat the records while listening to a podcast or watching a TV show.
+This game is directed towards a wide range of players with different amounts of skill and gaming history. Because the game is built around the idea of  "choose your own difficulty", it can be played and enjoyed by many different kinds of gamers. The levels are short and sweet at a maximum of a couple of minutes. This makes the game easy to pick up and play without needing a large time or attention commitment. The player does not need to put full focus into the game and can instead enjoy trying to beat the records while listening to a podcast or watching a TV show.
 
-The more casual crowd can have fun driving through the levels and progressing one level at a time. Meanwhile the more competitive and hardcore gamers have the chance to try clearing all the gold medals for the levels. The more speedrun centric people can also try to get the absolute best times they can and drive against the times of other people. More on this can be found in the Game Elements section.
+The more casual crowd can have fun driving through the levels and progressing one level at a time. Meanwhile the more competitive gamers have the chance to clear all of the gold medals for the levels. The more speedrun centric people can also try to get the absolute best times they can and drive against the times of other people. This would be possible by creating an online leaderboard. That would be a nice feature but we are not sure if we will have time to develop it. More on this can be found in the [Game Elements](#game-elements) -section.
 
 ## Game concepts
 
@@ -47,23 +47,44 @@ The game will also include a scoreboard of the best times on the levels. When th
 
 ### How does it differ to other existing games?
 
-The game differs form other games by being easier and faster to just pick up and play. It respects your time by not including anything unnecessary to the gameplay, like cutscenes. Perfect for the busy and multitasking player of today!
+The game differs form other games by being easier and faster to just pick up and play. It respects your time by not including anything unnecessary to the gameplay loop, like cutscenes. Perfect for the busy and multitasking player of today!
 
-On top of this the gameplay loop is designed to be simple while providing potential for it's own community of time trialing fans.
+On top of this, the gameplay loop is designed to be simple, while providing potential for it's own community of time trialing fans.
 
-By keeping the theming fun and lighthearted, it allows for fun to be had while playing it without taking itself too seriously. This also has the chance of creating fun gameplay moments that have the potential to interest people to show it to their friends.
+By keeping the theming fun and lighthearted, it allows for fun to be had while playing it without taking itself too seriously. This also has the chance of creating fun gameplay moments that have the potential to interest people to show it to their friends. This includes streamers and content creators for example.
 
-### Why is it better?
+### Why is it better than the competitors?
 
 The game is better than the competition because it respects the player and lets them create their own level of challenge. It does not expect the levels to be beaten in a singular way, providing possibilities for creativity and expression in the gameplay.
 
+On top of this, it respects the player's time and does not require your entire attention to have fun and enjoy.
+
 ### How do you plan to make money with it?
+
+There are multiple possibilities for micro-transactions. By using multiple of these, the game could have a better chance at being financially profitable. The following ideas try not to disturb the gameplay and will **NOT** affect your individual level success.
+
+1. Level progression help
 
 The level progression could be tied to your customer satisfaction score from the previously played levels. This way the player would need to achieve a specified level of success before continuing to the next levels. The customer satisfaction could then be bribed via in-game micro-transactions that would let you progress without succeeding in the prior delivery levels.
 
-Skins for the delivery car would provide the player with chance to stand out from other players. These skins could be purchased with the game progression currency (like the customer satisfaction score) or bought with in-game premium currency (like the bribes in the previous paragraph).
+2. Skins and cosmetics
 
-Finally, the game levels could include big advertisement boards with purchasable advertisement spots. The starting point could have these banners as well. This way the monetization would not interfere with the gameplay and the game world would stay feeling consistent and grounded in reality.
+Skins for the delivery car would provide the player with chance to stand out from other players. These skins could be purchased with the game progression currency (like the customer satisfaction score) or bought with in-game premium currency (like the bribes in the previous paragraph). This way they do not get in the way of the gameplay, but provide players with the possibility of expression and status. Examples for games that use the same kinds of tactics include the following:
+
+- **Team Fortress 2** | Hats, weapons, emotes
+- **Fortnite** | Skins, emotes, music
+- **Counter Strike 2** | Skins, stickers, event passes
+- **World of Warcraft** | Cosmetic items
+
+3. In-game advertisements
+
+Finally, the game levels could include big advertisement boards with purchasable advertisement spots. The start of the level could have these banners as well. This way the monetization would not interfere with the gameplay and the game world would stay feeling consistent and grounded in reality. You can see these ad spots and banners all over in motorsport like in the following reference pictures. 
+
+- Example 1: [**WRC Rally** | Jyväskylä, Harju](https://scontent-hel3-1.xx.fbcdn.net/v/t39.30808-6/297906267_5215677508544946_4432940043101862091_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=127cfc&_nc_ohc=GRFv2Vj5xnMQ7kNvgGzqgY4&_nc_zt=23&_nc_ht=scontent-hel3-1.xx&_nc_gid=Ans3sjEL_xH_7dk1e0GduOJ&oh=00_AYAeyZO_BRJoQb8otnRfnuceOJXX2WrtmOtaeuW_CzWChQ&oe=674B81B4)
+
+- Example 2: [**Formula 1** | Monaco, Main straight](https://www.monaco-tribune.com/wp-content/uploads/2024/02/calendrier-f1-2024-grand-prix-monaco-min.jpeg)
+
+- Example 3: [**Trackmania** | Formula E collaboration](https://pbs.twimg.com/media/GSwTffkXoAANpEh?format=jpg&name=4096x4096)
 
 ![The monetization ideas](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/monetization_ideas.png)
 
@@ -89,7 +110,7 @@ The main element of the game is time. This is used in each level as a player spe
 
 This element could also include a secret highly difficult time that would be shown to the player once they get the gold time. This time could be the best time of the creators of the level for example.
 
-#### Cleanliness
+#### Clean execution
 
 The other element planned for the game is for discouraging the player from hitting obstacles like walls or solid props. When the player would hit another obstacle, they would lose one of the pizza boxes from the top of their car. At the end of the level, the missing pizza boxes would count up to penalty time given.
 
@@ -218,6 +239,8 @@ The component can be found in the following link and it includes code comments w
 
 The game's art style is low poly. Which means that the assets' topology is very minimal. The user interface is more modern, which gives the game a nice contrast of classic and modern.
 
+![Screenshot of the game](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/game_screenshot.jpg)
+
 ### Menus
 
 - Title screen / Main menu
@@ -290,7 +313,7 @@ The game progresses one level at time. The later levels could be locked behind a
 
 ## Updates
 
-The game will likely not receive updates after the game development module. If there is enough interest in it more levels could be easily added to the game post-launch.
+The game will likely not receive updates after the game development module. However, if there is enough interest, then more levels could be easily added to the game post-launch. With other content like micro-transactions and whatnot.
 
 ## References and extra information
 
