@@ -108,7 +108,7 @@ The suspension of the car is programmed by our team. It uses raycast to count th
 - Spring Travel
 - Damper Stiffness (zeta value)
 
-The suspension is comprised of 4 dampened springs. These springs use basic physics calculation for calculating the force upwards to keep the car off the ground. For calculating the dampened spring force, we use the following formula:
+The suspension is comprised of 4 dampened springs. These springs use basic physics calculation for calculating the force upwards to keep the car off the ground. All 4 raycast suspensions have their own calculations and work independently from one another. For calculating the dampened spring force, we use the following formula:
 
 ```csharp
 SpringForce = Offset * Stiffness
@@ -123,6 +123,80 @@ DamperStiffness = (2 * sqrt(SpringStiffness * CarMass)) * Zeta
 ```
 
 (LibreTexts, n.d.) (AshDev, 2024) (Toyful Games, 2022)
+
+#### Powertrain
+
+The powertrain of the car is in its own component/script. It includes the following editable parameters:
+
+- Drivetrain (FWD, RWD or AWD)
+- Minimum RPM
+- Maximum RPM
+- Peak Horse Power
+- Power Curve
+- Engine Braking Multiplier
+
+The drivetrain is used to choose which tires the forward force should be given to. In fwd the drive divided by 2 and is only given to the front wheels and in awd the force is divided by 4 and distributed evenly between all 4 tires.
+
+The forward force is calculated using the rpm and the power curve. The power curve is a built in unity element called Animation Curve. This way we can graphically add a formula that is used to calculate the horsepower of the car at a given rpm value. Animation Curve makes this very easy, since we don't need to come up with our own mathematic formulas and just do it visually.
+
+The formula for calculating the force is the following:
+
+```csharp
+HorsePower = PowerCurve.Evaluate(rpm / maxRpm);
+Torque = (HorsePower * 5252) / rpm;
+TorquePerTire = 2; // or 4 if AWD is on
+// for each tire
+Force = TorquePerTire / tire.radius;
+```
+
+The engine braking is then calculated by the following formula. But only if the brake or gas is not pressed
+
+```csharp
+Force = CarMass * EngineBrakingMultiplier;
+Deceleration = Force * (PowerCurve.Evaluate(rpm / maxRpm) * 3);
+```
+
+#### Steering
+
+The steering component is used for rotating the front tires as well as handling the sideways traction of the tires. This way the car does not slide sideways erratically. It had the following editable parameters.
+
+- Steering Curve
+- Max Steering Angle
+- Sideways Grip Multiplier
+
+The steering curve is also an Animation Curve that is used to calculate the current maximum amount that the front tires can be rotated sideways. This is used so that in higher speeds, the steering does not turn as fast as in low speed. This is done so that the car will stay more controllable on keyboard. Since the keyboard does not give analogue values. Without this calculation, the car would feel weird to drive.
+
+This addition was inspired by modern cars with this same functionality as well as Crazy Taxi. We did not want our car to control better than in that game, where the controls were erratic to say the least.
+
+The sideways grip is calculated using the simple formula of:
+
+```
+TireGrip = tire.GripCurve.Evaluate(CurrentSpeed);
+desiredVelocityChange = (ChangeInVelocity / Time) * TireGrip;
+```
+
+(Toyful Games, 2022)
+
+#### Braking
+
+The braking component uses the following editable parameters:
+
+- Break Force
+- Break Balance
+
+The break force is the force that the brakes give in newtons per square meter (N/m^2). This is used to calculate the desired deceleration of the car when the brake is pressed.
+
+The brake balance is used to split the brake force between the front and rear axles. It can also be referred to as front brake bias, since the value depicts how much of the brake force should be put to the front tires.
+
+The formula for calculating the deceleration is the following:
+
+```csharp
+Deceleration = BreakForce / CarMass;
+FrontBrakeForce = Deceleration * BreakBalance;
+RearBrakeForce = BreakForce - FrontBrakeForce;
+```
+
+The braking component also handles the reverse gear, which is activated when the car is still and the player presses the brake button down.
 
 ## User interface
 
