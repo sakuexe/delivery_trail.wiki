@@ -304,7 +304,7 @@ LibreTexts. n.d. _15.6 Damped Oscillations_. [https://phys.libretexts.org/Booksh
 
 Unity. n.d-a. _Input Manager_. [https://docs.unity3d.com/Manual/class-InputManager.html](https://docs.unity3d.com/Manual/class-InputManager.html)
 
-TigerBeetle. 5.11.2024. _Tiger Style_. [https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md](https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md)
+Batiati. R., Kladov. A., Schwartz. E. & Swayne. L. 5.11.2024. _Tiger Style_. [https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md](https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md)
 
 Toyful Games. 9.7.2022. _Making Custom Car Physics in Unity (for Very Very Valet)_ [https://www.youtube.com/watch?v=CdPYlj5uZeI](https://www.youtube.com/watch?v=CdPYlj5uZeI)
 
