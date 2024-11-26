@@ -141,7 +141,7 @@ The powertrain of the car is in its own component/script. It includes the follow
 
 The drivetrain is used to choose which tires the forward force should be given to. In fwd the drive divided by 2 and is only given to the front wheels and in awd the force is divided by 4 and distributed evenly between all 4 tires.
 
-The forward force is calculated using the rpm and the power curve. The power curve is a built in unity element called Animation Curve. This way we can graphically add a formula that is used to calculate the horsepower of the car at a given rpm value. Animation Curve makes this very easy, since we don't need to come up with our own mathematic formulas and just do it visually.
+The forward force is calculated using the rpm and the power curve. The power curve is a built in unity element called Animation Curve. This way we can graphically add a formula that is used to calculate the horsepower of the car at a given rpm value. Animation Curve makes this very easy, since we don't need to come up with our own mathematic formulas and just do it visually. (Game Dev Guide, 2021)
 
 The formula for calculating the force is the following:
 
@@ -172,11 +172,11 @@ The steering component is used for rotating the front tires as well as handling 
 - Max Steering Angle
 - Sideways Grip Multiplier
 
-The steering curve is also an Animation Curve that is used to calculate the current maximum amount that the front tires can be rotated sideways. This is used so that in higher speeds, the steering does not turn as fast as in low speed. This is done so that the car will stay more controllable on keyboard. Since the keyboard does not give analogue values. Without this calculation, the car would feel weird to drive.
+The steering curve is also an Animation Curve that is used to calculate the current maximum amount that the front tires can be rotated sideways. This is used so that in higher speeds, the steering does not turn as fast as in low speed. This is done so that the car will stay more controllable on keyboard. Since the keyboard does not give analogue values. Without this calculation, the car would feel weird to drive. (Game Dev Guide, 2021)
 
 This addition was inspired by modern cars with this same functionality as well as Crazy Taxi. We did not want our car to control better than in that game, where the controls were erratic to say the least.
 
-The sideways grip is calculated using the simple formula of:
+The sideways grip is calculated per tire using the simple formula of:
 
 ```
 TireGrip = tire.GripCurve.Evaluate(CurrentSpeed);
@@ -297,6 +297,8 @@ The game will likely not receive updates after the game development module. If t
 ### References
 
 Ash Dev. 8.3.2024. _Arcade Car Controller Part 1 | Suspension tutorial Unity | AshDev_. [https://www.youtube.com/watch?v=sWshRRDxdSU](https://www.youtube.com/watch?v=sWshRRDxdSU&t=409s)
+
+Game Dev Guide. 29.10.2021. _Why Animation Curves In Unity Are So Useful_. [https://www.youtube.com/watch?v=Nc9x0LfvJhI](https://www.youtube.com/watch?v=Nc9x0LfvJhI)
 
 LibreTexts. n.d. _15.6 Damped Oscillations_. [https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)/15%3A_Oscillations/15.06%3A_Damped_Oscillations)](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/Book%3A_University_Physics_I_-_Mechanics_Sound_Oscillations_and_Waves_(OpenStax)/15%3A_Oscillations/15.06%3A_Damped_Oscillations)
 
