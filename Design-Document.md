@@ -280,6 +280,14 @@ In our game code, we use Assertion-esque checks that help identify errors and th
 
 The main character of the game is you, the player controlling the car. The game also includes characters like the boss of the fast food establishment. The customers could also have dialogue that they say during the deliveries, but that is a lower priority.
 
+The characters you deliver the food to are extremely nit picky and whiny. They have different personality types. These could include the following:
+
+- **The micro-manager**: Keeps telling the player how he would do it. _"You should take this shortcut here, it's way faster!"_.
+- **The old man**: An old person that thinks all young people are lazy. _"Back in my day this pizza would be coming out of me by now!"_.
+- **The picky one**: A person that does not know how to choose and keeps correcting their wants. _"I reeeally want pineapple on my pizza ... Hey, remember the pineapple, can you take it off actually? Thank youuuu"_.
+
+Another idea for the story is that your boss is constantly asking more and more of you. Sending you to weirder and weirder places. This way the game could end up at very abstract situations that are very unrealistic but fun.
+
 As established in the previous sections, the game does not prioritize the story. It is likely that due to the incredibly small development time, that there is no story at all. Other than deliver the pizzas and make the customers happy.
 
 ## Game progression
