@@ -239,6 +239,8 @@ The component can be found in the following link and it includes code comments w
 
 The game's art style is low poly. Which means that the assets' topology is very minimal. The user interface is more modern, which gives the game a nice contrast of classic and modern.
 
+The levels are a mix of urban and more rural areas. In the future the levels could get more and more absurd and more unrealistic and wacky. The story would mix with the gradual incrementing of the absurdness.
+
 ![Screenshot of the game](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Images/game_screenshot.jpg)
 
 ### Menus
