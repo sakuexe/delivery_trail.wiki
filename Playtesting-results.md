@@ -1,0 +1,1 @@
+The playtesting is conducted via discord or in person. The comments gathered from the playtest sessions will be collected to this page.
