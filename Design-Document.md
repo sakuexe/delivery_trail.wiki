@@ -120,6 +120,18 @@ These are the main elements of the gameplay that the game uses to rank your succ
 
 ### Game Mechanics
 
+#### Simplified explanation
+
+The car is programmed to use multiple different components that all handle their respective parts of the car. These components include the powertrain (motor and force transfer), suspension and steering. As you can see, these components are very closely aligned to their real world counterparts. This was possible with the use of real physics in the programming. The physics and formulas used will be gone through in the other headings of the Game Mechanics part.
+
+We wanted the parts of the car to be split to their own parts, so that we could modify the code within them more easily. It also makes the editor experience of working with the car simpler and more organized.
+
+The main goal with the feel of the car is to have it be fun to drive. The physics are using real formulas, but the values are all adjustable, so that they can be made more arcade-y. Because the most important part is that the game is fun to play. To achieve this, the steering includes a steering angle curve that is tied to the speed of the car. This way if you are driving faster you steer less. This makes the car especially more controllable on keyboard and mouse. This is possible because, just like in the real world, the faster you drive the more change your small impacts have. This same feature is also available on many real world cars of the last 5 years.
+
+The car uses the brake pedal for reversing. This means that the player does not need to know how to change gears to go back. This was quite a bit harder to code than the alternative, but the end result is more intuitive and straight forward.
+
+Lastly, the game includes a respawn button. This way the player can easily revert back to an older state of the level if they are stuck. The respawn mechanic uses the game's checkpoint system to revert the player's car's rigidbody to a prior state. This state is collected when the player goes through a checkpoint. Because the checkpoint system saves the player's rigidbody values, the player will be able to respawn with the same speed, direction and rpm as when they hit the checkpoint. This makes it easier to design levels, since you do not need to make sure that the player is able to continue from the checkpoint if they have respawned.
+
 #### Car suspension
 
 The suspension of the car is programmed by our team. It uses raycast to count the amount of force that needs to be given to the car to keep it off the ground. The properties of it can be changed. It includes the following editable properties:
@@ -234,6 +246,35 @@ The braking component also handles the reverse gear, which is activated when the
 The component can be found in the following link and it includes code comments with formulas and extra info
 
 [Braking.cs -script](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Code/Vehicle/Braking.cs)
+
+#### Respawning
+
+When the player presses the respawn action on their controlscheme of choice, they will be teleported back to the latest checkpoint. If no checkpoints are present or have been reached, the player respawns at the spawn point of the game. If this respawn position is the start of the game, the level timer also starts over. This way you do not need to go to the pause menu to restart every time.
+
+The underlying system that makes respawning possible is the checkpoint system. This system is part of the `GameManager` singleton class, that is present in all of the level scenes. The system is a simple dynamic list of `Checkpoint` class instances. This checkpoint class includes the following values inside.
+
+```csharp
+    public float rpm { get; private set; }
+    // all the information about the rigidbody at the time of the checkpoint
+    public Vector3 position { get; private set; }
+    public Quaternion rotation { get; private set; }
+    public Vector3 linearVelocity { get; private set; }
+    public Vector3 angularVelocity { get; private set; }
+    public Vector3 inertiaTensor { get; private set; }
+    public Quaternion inertiaTensorRotation { get; private set; }
+    public float linearDamping { get; private set; }
+    public float angularDamping { get; private set; }
+```
+
+This is a lot, but it is needed, since the rigidbody component has a lot of moving parts. When the player hits the checkpoint all of these values are extracted form the rigidbody and stored inside the `Checkpoint` instance. This way, it is as easy as applying these to the player's rigidbody when they respawn.
+
+This was not as simple in practice, but the end result we got worked well enough. It uses lots of waiting for the physics engine to synchronize. Without these physics frame waits, the car would go crazy. The applying of these forces is done twice in a row. We do not know why it is needed twice, but for some reason, it stabilizes the respawning system nicely.
+
+For more information on the system, please take a closer look at the following code files. They include lots of documentation and extra info on the inner workings of this system.
+
+[Assets/Code/Level/Checkpoint.cs](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Code/Level/Checkpoint.cs),
+[Assets/Code/Level/CheckpointController.cs](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Code/Level/CheckpointController.cs),
+[Assets/Code/Vehicle/CarController.cs](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Code/Vehicle/CarController.cs#L136)
 
 ## User interface
 
