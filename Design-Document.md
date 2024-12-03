@@ -307,6 +307,8 @@ These controls are added with Unity's Input Manager toolkit. This allows us to a
 - **Braking**: Left trigger
 - **Steering**: Left analogue stick
 - **Camera Movement**: Right analogue stick
+- **Respawn**: Top button
+- **Pause**: Start button
 
 #### Keyboard and mouse bindings
 
@@ -314,6 +316,8 @@ These controls are added with Unity's Input Manager toolkit. This allows us to a
 - **Braking**: S | Down-arrow | Right mouse button
 - **Steering**: A (left) D (right) | Left and right arrow keys
 - **Camera Movement**: Mouse movement
+- **Respawn**: R
+- **Pause**: Escape key
 
 ### Error handling
 
