@@ -4,6 +4,10 @@ The playtesting is conducted via discord or in person. The comments gathered fro
 
 ## Janika
 
+Time of playtest: 3.12.2024
+
+Build used for the playtest: [v0.1.1](https://github.com/sakuexe/delivery_trail/releases/tag/v0.1.1)
+
 - **Level 2**, difficulities in telling where you are supposed to go
 - **level 3**, the pizza boxes are below the ground (do NOT move the car model without moving the entire prefab)
 - Pause menu buttons not working with mouse (arrows work and gamepad works)
@@ -17,6 +21,10 @@ The playtesting is conducted via discord or in person. The comments gathered fro
 Janika's github page: [@JanikaSalminen](https://github.com/JanikaSalminen)
 
 ## Kaan
+
+Time of playtest: 3.12.2024
+
+Build used for the playtest: [v0.1.1](https://github.com/sakuexe/delivery_trail/releases/tag/v0.1.1)
 
 - Initial camera controls took time to get used to
 - Game could use maybe different types of objectives, other than just a to b
