@@ -1,18 +1,24 @@
 The playtesting is conducted via discord or in person. The comments gathered from the playtest sessions will be collected to this page.
 
-janika:
-level 2, hankala sanoa minne menee
-level 3: pizza boxit maan alla
-pause menu nappulat ei toimi
-kääntymistä tweakata
-peruutus nopeampaa
-respawn nappula liian häiritsevä
-hover effects nappuloihin
+# Player Feedback 
 
-kaan:
-the camera controls are very confusing with mouse
-different types of objectives
-urban theme
-the level 1 road is perfect width
-high speed turning less responsive
-okay with camera controls on mouse
+## Janika
+
+- **Level 2**, difficulities in telling where you are supposed to go
+- **level 3**, the pizza boxes are below the ground (do NOT move the car model without moving the entire prefab)
+- Pause menu buttons not working with mouse (arrows work and gamepad works)
+- High speed steering responsivity should be tweaked a small bit
+- The max reverse speed should be a bit faster
+- The respawn helper button can become too distracting. Maybe a max show amount should be included. Or then disable completely on later levels
+- The menu buttons should include hover effects to make it easier see the interaction
+- The road width could be a good bit wider
+- Prefers to have the camera controls instead of getting rid of them
+
+## Kaan
+
+- Initial camera controls took time to get used to
+- Game could use maybe different types of objectives, other than just a to b
+- Prefers the urban theme of the first level
+- The level 1 road is the perfect width of all the levels
+- High speed turning could be even less responsive
+- Felt that the camera controls on mouse are okay feeling and prefers having them over not having them
