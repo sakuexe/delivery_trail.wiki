@@ -34,3 +34,10 @@ Build used for the playtest: [v0.1.1](https://github.com/sakuexe/delivery_trail/
 - Felt that the camera controls on mouse are okay feeling and prefers having them over not having them
 
 Kaan's github page: [@kaanic](https://github.com/kaanic)
+
+## School 4.12.2024
+
+- Long beacon or an indicator arrow to show where to go
+- Less trees in the way of shortcuts
+- Make the medals more contextually fitting to the game
+- Make the start of the acceleration feel faster
