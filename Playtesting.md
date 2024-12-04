@@ -14,6 +14,8 @@ The playtesting is conducted via discord or in person. The comments gathered fro
 - The road width could be a good bit wider
 - Prefers to have the camera controls instead of getting rid of them
 
+Janika's github page: [@JanikaSalminen](https://github.com/JanikaSalminen)
+
 ## Kaan
 
 - Initial camera controls took time to get used to
@@ -22,3 +24,5 @@ The playtesting is conducted via discord or in person. The comments gathered fro
 - The level 1 road is the perfect width of all the levels
 - High speed turning could be even less responsive
 - Felt that the camera controls on mouse are okay feeling and prefers having them over not having them
+
+Kaan's github page: [@kaanic](https://github.com/kaanic)
