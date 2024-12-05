@@ -41,3 +41,4 @@ Kaan's github page: [@kaanic](https://github.com/kaanic)
 - Less trees in the way of shortcuts
 - Make the medals more contextually fitting to the game
 - Make the start of the acceleration feel faster
+- Enable v-sync (could fix the visual stutter with the car)
