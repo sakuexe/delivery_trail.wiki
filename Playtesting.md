@@ -40,10 +40,10 @@ Kaan's github page: [@kaanic](https://github.com/kaanic)
 - Long beacon or an indicator arrow to show where to go
 - Less trees in the way of shortcuts
 - Make the medals more contextually fitting to the game
-- Make the start of the acceleration feel faster ✅
-- Enable v-sync (could fix the visual stutter with the car) ✅
+- Make the start of the acceleration feel faster ✅ ([da1408730558ca232813b0e06d3bababc117a57b](https://github.com/sakuexe/delivery_trail/commit/da1408730558ca232813b0e06d3bababc117a57b))
+- Enable v-sync (could fix the visual stutter with the car) ✅ ([da1408730558ca232813b0e06d3bababc117a57b](https://github.com/sakuexe/delivery_trail/commit/da1408730558ca232813b0e06d3bababc117a57b))
 
 ## Mika
 
-- Lock the mouse ✅
+- Lock the mouse ✅ ([9cc3cfa90f5f7c0437dece3cddaf93ffdba14878](https://github.com/sakuexe/delivery_trail/commit/9cc3cfa90f5f7c0437dece3cddaf93ffdba14878))
 - Make the camera work smoother by adjusting the parameters of Cinemachine
