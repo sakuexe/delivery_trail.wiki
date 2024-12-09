@@ -10,7 +10,7 @@ Build used for the playtest: [v0.1.1](https://github.com/sakuexe/delivery_trail/
 
 - **Level 2**, difficulities in telling where you are supposed to go
 - **level 3**, the pizza boxes are below the ground (do NOT move the car model without moving the entire prefab)
-- Pause menu buttons not working with mouse (arrows work and gamepad works)
+- Pause menu buttons not working with mouse (arrows work and gamepad works) ✅
 - High speed steering responsivity should be tweaked a small bit
 - The max reverse speed should be a bit faster
 - The respawn helper button can become too distracting. Maybe a max show amount should be included. Or then disable completely on later levels
@@ -40,8 +40,8 @@ Kaan's github page: [@kaanic](https://github.com/kaanic)
 - Long beacon or an indicator arrow to show where to go
 - Less trees in the way of shortcuts
 - Make the medals more contextually fitting to the game
-- Make the start of the acceleration feel faster
-- Enable v-sync (could fix the visual stutter with the car)
+- Make the start of the acceleration feel faster ✅
+- Enable v-sync (could fix the visual stutter with the car) ✅
 
 ## Mika
 
