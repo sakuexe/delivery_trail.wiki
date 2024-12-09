@@ -45,5 +45,5 @@ Kaan's github page: [@kaanic](https://github.com/kaanic)
 
 ## Mika
 
-- Lock the mouse
+- Lock the mouse ✅
 - Make the camera work smoother by adjusting the parameters of Cinemachine
