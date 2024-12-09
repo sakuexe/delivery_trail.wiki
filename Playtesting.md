@@ -42,3 +42,8 @@ Kaan's github page: [@kaanic](https://github.com/kaanic)
 - Make the medals more contextually fitting to the game
 - Make the start of the acceleration feel faster
 - Enable v-sync (could fix the visual stutter with the car)
+
+## Mika
+
+- Lock the mouse
+- Make the camera work smoother by adjusting the parameters of Cinemachine
