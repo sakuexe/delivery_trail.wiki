@@ -12,3 +12,5 @@
 ![review 12](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Reviews/school_presentation_review_12.jpg)
 ![review 13](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Reviews/school_presentation_review_13.jpg)
 ![review 14](https://github.com/sakuexe/delivery_trail/blob/main/Assets/Docs/Reviews/school_presentation_review_14.jpg)
+
+The average score: **4.09285714286**
